@@ -6,6 +6,7 @@
 <meta content='width=device-width, initial-scale=1' name='viewport'/>
 <meta content='#060607' name='theme-color'/>
 <b:include data='blog' name='all-head-content'/>
+<meta content='A4ABD42269A9AF9D17E874788E9A6025' name='msvalidate.01'/>
 <b:if cond='data:view.isHomepage'>
 <title><data:blog.title.escaped/> | AI travel concierge for India, built by locals in Agra</title>
 <meta content='Plan your Agra and India trip with Alderich: honest local guides, day-by-day plans, Taj Mahal tips, tours and hotels, written by people who live in Agra.' name='description'/>
