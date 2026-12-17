@@ -11,7 +11,8 @@
 <title><data:blog.title.escaped/> | AI travel concierge for India, built by locals in Agra</title>
 <meta content='Plan your Agra and India trip with Alderich: honest local guides, day-by-day plans, Taj Mahal tips, tours and hotels, written by people who live in Agra.' name='description'/>
 <b:else/>
-<title><data:view.title.escaped/> | <data:blog.title.escaped/></title>
+<b:if cond='data:view.isError'><title>Page not found | Alderich</title><b:elseif cond='data:view.isLabelSearch'/><title><data:view.search.label.escaped/> travel guides | Alderich</title><b:elseif cond='data:view.isSearch'/><title>Search results | Alderich</title><b:else/><title><data:view.title.escaped/> | <data:blog.title.escaped/></title></b:if>
+<b:if cond='data:view.isSingleItem and data:view.description'><meta expr:content='data:view.description.escaped' name='description'/></b:if>
 </b:if>
 <link href='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/favicon-32.png' rel='icon' sizes='32x32' type='image/png'/>
 <link href='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/favicon-180.png' rel='apple-touch-icon'/>
@@ -50,7 +51,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 .hdr{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
 .hdr .logo img{height:40px;width:auto}
 .nav{display:flex;gap:30px;font-size:14px;font-weight:600}.nav a{color:#A8A39A;padding:12px 0}.nav a:hover{color:#fff}
-.hdr-r{display:flex;align-items:center;gap:10px}
+.hdr-r{display:flex;align-items:center;gap:10px}.hdr .btn{white-space:nowrap}
 .clock{display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.12);font-size:13px;color:#B3AEA4}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
 /* hero */
@@ -138,7 +139,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 .fcta .arr{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--ink);color:#060607;font-size:34px;transition:transform .3s}.fcta:hover .arr{transform:translateX(10px)}
 .fbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-bottom:40px;font-size:13px;color:#7A756C}
 .fbar nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:14px}.fbar nav a{color:#B3AEA4;padding:10px 0}
-@media (max-width:900px){.nav,.clock,.hide-m{display:none}.hero-card{height:460px}.v360{height:460px}}
+@media (max-width:900px){.clock,.hide-m{display:none}.hdr{flex-wrap:wrap;row-gap:6px}.nav{order:3;width:100%;gap:22px;overflow-x:auto;font-size:13px;scrollbar-width:none}.nav a{padding:6px 0;white-space:nowrap}.hero-card{height:460px}.v360{height:460px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
 ]]></b:skin>
 <b:if cond='data:view.isHomepage'>
@@ -168,7 +169,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <p class='badge up'><span class='holo' style='font-weight:800'>&#9679; Live</span>AI travel concierge, built by locals in Agra</p>
 <h1 class='up' style='animation-delay:.1s'>India,<br/><span class='holo'>decoded.</span></h1>
 <p class='lead up' style='animation-delay:.25s'>Tell Alderich how you like to travel. Get a plan that only a local would know, with the tours and stays to match.</p>
-<form action='/search' class='ask up' method='get' role='search' style='animation-delay:.4s'>
+<form action='/search' class='ask up' id='ask' method='get' role='search' style='animation-delay:.4s'>
 <span aria-hidden='true' style='font-family:Unbounded,sans-serif;font-size:13px;color:#9D93E8'>&#8984;</span>
 <label class='sr' for='ald-q'>Ask Alderich</label>
 <input id='ald-q' name='q' placeholder='Plan 2 days in Agra on a mid budget&#8230;' type='search'/>
@@ -231,9 +232,9 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <section class='wrap sec sv' id='experiences'>
 <div class='sec-head'><h2 class='h2'>Experiences</h2><p style='font-size:12px;color:#7A756C'>Partner links</p></div>
 <div class='rows'>
-<div class='xrow'><img alt='Close-up of the Taj Mahal dome' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/tour-sunrise.jpg'/><div class='tx'><small style='color:#E6CF9A'>MOST POPULAR</small><h3>Taj Mahal sunrise tour</h3><p>Licensed guide, before the crowds arrive.</p></div><p style='margin:0;font-size:15px;color:#D6D1C6'>From <strong>[PRICE]</strong></p><a class='btn btn-ghost' href='#' rel='sponsored nofollow noopener' target='_blank'>Check availability &#8594;</a></div>
-<div class='xrow'><img alt='Expressway at dawn' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/tour-daytrip.jpg'/><div class='tx'><small style='color:#C9A25E'>FROM DELHI</small><h3>Same-day Delhi to Agra</h3><p>Taj Mahal and Agra Fort, back in Delhi by night.</p></div><p style='margin:0;font-size:15px;color:#D6D1C6'>From <strong>[PRICE]</strong></p><a class='btn btn-ghost' href='#' rel='sponsored nofollow noopener' target='_blank'>Check availability &#8594;</a></div>
-<div class='xrow'><img alt='Buland Darwaza at Fatehpur Sikri' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/tour-fatehpur.jpg'/><div class='tx'><small style='color:#F3E6C4'>HALF DAY</small><h3>Fatehpur Sikri from Agra</h3><p>Akbar&#39;s red sandstone city, back by afternoon.</p></div><p style='margin:0;font-size:15px;color:#D6D1C6'>From <strong>[PRICE]</strong></p><a class='btn btn-ghost' href='#' rel='sponsored nofollow noopener' target='_blank'>Check availability &#8594;</a></div>
+<div class='xrow'><img alt='Close-up of the Taj Mahal dome' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/tour-sunrise.jpg'/><div class='tx'><small style='color:#E6CF9A'>MOST POPULAR</small><h3>Taj Mahal sunrise tour</h3><p>Licensed guide, before the crowds arrive.</p></div><a class='btn btn-ghost' href='https://www.getyourguide.com/s/?q=Taj%20Mahal%20sunrise%20tour' rel='nofollow noopener' target='_blank'>Check availability &#8594;</a></div>
+<div class='xrow'><img alt='Expressway at dawn' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/tour-daytrip.jpg'/><div class='tx'><small style='color:#C9A25E'>FROM DELHI</small><h3>Same-day Delhi to Agra</h3><p>Taj Mahal and Agra Fort, back in Delhi by night.</p></div><a class='btn btn-ghost' href='https://www.getyourguide.com/s/?q=Delhi%20to%20Agra%20same%20day%20tour' rel='nofollow noopener' target='_blank'>Check availability &#8594;</a></div>
+<div class='xrow'><img alt='Buland Darwaza at Fatehpur Sikri' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/tour-fatehpur.jpg'/><div class='tx'><small style='color:#F3E6C4'>HALF DAY</small><h3>Fatehpur Sikri from Agra</h3><p>Akbar&#39;s red sandstone city, back by afternoon.</p></div><a class='btn btn-ghost' href='https://www.getyourguide.com/s/?q=Fatehpur%20Sikri%20from%20Agra' rel='nofollow noopener' target='_blank'>Check availability &#8594;</a></div>
 </div>
 </section>
 </div>
@@ -256,6 +257,8 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <b:if cond='data:posts.size == 0'><p style='color:#8E897F'>New guides are coming soon.</p></b:if>
 <b:elseif cond='data:view.isSingleItem'/>
 <b:loop values='data:posts' var='post'><b:include data='post' name='article'/></b:loop>
+<b:elseif cond='data:view.isError'/>
+<div class='archive'><h1>Page not found</h1><p style='color:#B3AEA4;max-width:560px'>This page has moved or never existed. Try one of our guides, or search for what you need.</p><p style='display:flex;gap:12px;flex-wrap:wrap;margin-top:28px'><a class='btn' expr:href='data:blog.homepageUrl'>Go to homepage</a><a class='btn btn-ghost' href='/search/label/Agra'>Agra guides</a></p></div>
 <b:else/>
 <div class='archive'>
 <h1><b:if cond='data:view.isSearch and data:view.search.query'>Results for &#8220;<data:view.search.query.escaped/>&#8221;<b:elseif cond='data:view.isLabelSearch'/><data:view.search.label.escaped/> guides<b:else/>All guides</b:if></h1>
@@ -306,7 +309,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <div class='a'>No, it&#39;s closed to general visitors every Friday. Use that day for Agra Fort, Mehtab Bagh or Fatehpur Sikri.</div>
 <div class='q'>Can I do Agra as a day trip from Delhi?</div>
 <div class='a'>Yes. Leave early by train or car, see the Taj and Agra Fort, and you&#39;re back in Delhi by night.</div>
-<div class='a' style='font-size:14px;color:#8E897F;padding:14px 18px'>Alderich is typing<span class='caret'> &#9613;</span></div>
+<a class='a' href='#ask' style='display:inline-block;font-size:14px;color:#E6CF9A;padding:14px 18px'>Have another question? Ask it at the top &#8593;</a>
 </div>
 </section>
 </b:if>
@@ -364,7 +367,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
   }
   if(pEl && dEl && vEl) render();
   // 360 view
-  var STREETVIEW = '';
+  var STREETVIEW = 'https://maps.google.com/maps?layer=c&cbll=27.17365,78.04212&cbp=11,0,0,0,0&output=svembed';
   var go = document.getElementById('ald-360-go'), box = document.getElementById('ald-360');
   if(go && box){ go.onclick = function(){
     if(STREETVIEW && STREETVIEW.indexOf('http')===0){
