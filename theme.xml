@@ -57,7 +57,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 .hero:before{content:'';position:absolute;inset:-200px -400px 0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:80px 80px;-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 65%);mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 65%);pointer-events:none}
 .hero-l{position:relative;flex:1 1 560px;min-width:0}
 .badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 32px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);font-size:13px;font-weight:600;color:#D6D1C6}
-.hero h1{font-size:clamp(54px,8.2vw,132px);line-height:.92;font-weight:800}
+.hero h1{font-size:clamp(54px,6.4vw,112px);line-height:.92;font-weight:800}
 .lead{margin:34px 0 40px;max-width:520px;font-size:19px;line-height:1.6;color:var(--mute)}
 .ask{position:relative;max-width:580px;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 20px;border-radius:20px;background:var(--s1);border:1px solid rgba(255,255,255,.12);box-shadow:0 0 0 6px rgba(157,147,232,.06),0 30px 80px rgba(0,0,0,.6)}
 .ask input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--ink);font-size:16px;font-family:inherit;padding:14px 0}
@@ -313,7 +313,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <footer style='border-top:1px solid rgba(255,255,255,.08)'>
 <a class='wrap fcta' expr:href='data:blog.homepageUrl + &quot;#planner&quot;'><span class='disp'>Start <span class='holo'>planning</span></span><span aria-hidden='true' class='arr'>&#8594;</span></a>
 <div class='wrap fbar'>
-<p style='margin:0'>&#169; 2026 Alderich &#183; Agra, India</p>
+<p style='margin:0'>&#169; 2026 Alderich. All rights reserved.</p>
 <nav aria-label='Footer'>
 <a href='/p/about.html'>About</a><a href='/p/contact.html'>Contact</a><a href='/p/privacy-policy.html'>Privacy policy</a><a href='/p/affiliate-disclosure.html'>Affiliate disclosure</a><a href='/p/disclaimer.html'>Disclaimer</a>
 </nav>
