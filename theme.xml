@@ -331,7 +331,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <div class='wrap fbar'>
 <p style='margin:0'>&#169; 2026 Alderich. All rights reserved.</p>
 <nav aria-label='Footer'>
-<a href='/p/about.html'>About</a><a href='/p/contact.html'>Contact</a><a href='/p/privacy-policy.html'>Privacy policy</a><a href='/p/affiliate-disclosure.html'>Affiliate disclosure</a><a href='/p/disclaimer.html'>Disclaimer</a>
+<a href='/p/about.html'>About</a><a href='/p/contact.html'>Contact</a><a href='/p/privacy-policy.html'>Privacy policy</a><a href='/p/affiliate-disclosure.html'>Affiliate disclosure</a><a href='/p/disclaimer.html'>Disclaimer</a><a href='/p/sitemap.html'>Sitemap</a>
 </nav>
 </div>
 </footer>
