@@ -215,7 +215,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <div class='strip'>
 <a class='dest' href='/search/label/Agra'><img alt='Taj Mahal in Agra at sunrise, seen through the main gate' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@8a3cca7/agra-dest.jpg'/><div class='dest-t'><span class='chip'>Live now</span><h3>Agra</h3><p>Taj Mahal &#183; Agra Fort &#183; Fatehpur Sikri</p></div></a>
 <a class='dest' href='/search/label/Jaipur'><img alt='Hawa Mahal in Jaipur' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/jaipur.jpg'/><div class='dest-t'><span class='chip'>Live now</span><h3>Jaipur</h3><p>Amber Fort &#183; Hawa Mahal &#183; 2-day plan</p></div></a>
-<div class='dest'><img alt='Humayun&#39;s Tomb in Delhi' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/delhi.jpg'/><div class='dest-t'><span class='chip soon'>Coming soon</span><h3>Delhi</h3></div></div>
+<a class='dest' href='/search/label/Delhi'><img alt='Humayun&#39;s Tomb in Delhi' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/delhi.jpg'/><div class='dest-t'><span class='chip'>Live now</span><h3>Delhi</h3><p>2-day plan &#183; Old Delhi food &#183; Airport to Agra</p></div></a>
 <div class='dest'><img alt='Varanasi ghats at dawn' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/varanasi.jpg'/><div class='dest-t'><span class='chip soon'>Coming soon</span><h3>Varanasi</h3></div></div>
 </div>
 </section>
