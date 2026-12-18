@@ -15,8 +15,8 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 (function(){var s=document.createElement('script');s.async=1;s.setAttribute('data-cmp-ab','2');s.src='https://emrldtp.com/NjE5NzY4.js?t=619768';document.head.appendChild(s);})();
 //]]></script>
 <b:if cond='data:view.isHomepage'>
-<title><data:blog.title.escaped/> | AI travel concierge for India, built by locals in Agra</title>
-<meta content='Plan your Agra and India trip with Alderich: honest local guides, day-by-day plans, Taj Mahal tips, tours and hotels, written by people who live in Agra.' name='description'/>
+<title><data:blog.title.escaped/> | Delhi, Agra and Jaipur travel guides by locals in Agra</title>
+<meta content='Plan Delhi, Agra and Jaipur with Alderich: honest guides, day-by-day plans, Taj Mahal tips, tours and stays, written and checked by our team in Agra.' name='description'/>
 <b:else/>
 <b:if cond='data:view.isError'><title>Page not found | Alderich</title><b:elseif cond='data:view.isLabelSearch'/><title><data:view.search.label.escaped/> travel guides | Alderich</title><b:elseif cond='data:view.isSearch'/><title>Search results | Alderich</title><b:else/><title><data:view.title.escaped/> | <data:blog.title.escaped/></title></b:if>
 <b:if cond='data:view.isSingleItem and data:view.description'><meta expr:content='data:view.description.escaped' name='description'/></b:if>
@@ -27,7 +27,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 <b:if cond='data:view.isHomepage'>
 <meta content='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/og-image.jpg' property='og:image'/>
 <meta content='India, decoded. | Alderich' property='og:title'/>
-<meta content='Honest local guides, day-by-day plans, tours and hotels for Agra and India.' property='og:description'/>
+<meta content='Honest guides and day-by-day plans for Delhi, Agra and Jaipur, from our team in Agra.' property='og:description'/>
 <b:elseif cond='data:view.isSingleItem and data:view.featuredImage'/>
 <meta expr:content='data:view.featuredImage' property='og:image'/>
 <b:else/>
@@ -81,6 +81,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 .card-foot small{display:block;margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
 /* sections */
 .sec{padding-bottom:130px}
+.gt{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gt-s{display:block;padding:28px;border:1px solid rgba(255,255,255,.12);border-radius:24px;text-decoration:none;color:inherit;transition:border-color .3s,transform .4s}.gt-s:hover{border-color:rgba(157,147,232,.6);transform:translateY(-6px)}.gt-s span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#E6CF9A}.gt-s h3{font-family:Unbounded,sans-serif;font-size:28px;margin:10px 0 8px;color:#F2EFE8}.gt-s p{margin:0;color:#8E897F;font-size:15px;line-height:1.5}@media (max-width:900px){.gt{grid-template-columns:1fr}}
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:36px}
 .sec-head p{margin:0;max-width:360px;font-size:16px;line-height:1.6;color:var(--mute)}
 .panel{position:relative;overflow:hidden;border-radius:40px;background:var(--s2);border:1px solid rgba(255,255,255,.09);padding:clamp(26px,4.5vw,64px)}
@@ -174,9 +175,9 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <div id='home'>
 <section class='wrap hero'>
 <div class='hero-l'>
-<p class='badge up'><span class='holo' style='font-weight:800'>&#9679; Live</span>AI travel concierge, built by locals in Agra</p>
+<p class='badge up'><span class='holo' style='font-weight:800'>&#9679; Live</span>Delhi &#183; Agra &#183; Jaipur, planned by locals in Agra</p>
 <h1 class='up' style='animation-delay:.1s'>India,<br/><span class='holo'>decoded.</span></h1>
-<p class='lead up' style='animation-delay:.25s'>Tell Alderich how you like to travel. Get a plan that only a local would know, with the tours and stays to match.</p>
+<p class='lead up' style='animation-delay:.25s'>Delhi, Agra and Jaipur, planned by locals in Agra. Tell us how you like to travel and get a plan only a local would know, with the tours and stays to match.</p>
 <form action='/search' class='ask up' id='ask' method='get' role='search' style='animation-delay:.4s'>
 <span aria-hidden='true' style='font-family:Unbounded,sans-serif;font-size:13px;color:#9D93E8'>&#8984;</span>
 <label class='sr' for='ald-q'>Ask Alderich</label>
@@ -217,6 +218,14 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <a class='dest' href='/search/label/Jaipur'><img alt='Hawa Mahal in Jaipur' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/jaipur.jpg'/><div class='dest-t'><span class='chip'>Live now</span><h3>Jaipur</h3><p>Amber Fort &#183; Hawa Mahal &#183; 2-day plan</p></div></a>
 <a class='dest' href='/search/label/Delhi'><img alt='Humayun&#39;s Tomb in Delhi' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/delhi.jpg'/><div class='dest-t'><span class='chip'>Live now</span><h3>Delhi</h3><p>2-day plan &#183; Old Delhi food &#183; Airport to Agra</p></div></a>
 <div class='dest'><img alt='Varanasi ghats at dawn' loading='lazy' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/varanasi.jpg'/><div class='dest-t'><span class='chip soon'>Coming soon</span><h3>Varanasi</h3></div></div>
+</div>
+</section>
+<section class='wrap sec sv' id='route'>
+<div class='sec-head'><div><p class='eyebrow'>The classic route</p><h2 class='h2'>The Golden <span class='holo'>Triangle.</span></h2></div><a class='btn btn-ghost' href='/2026/12/golden-triangle-itinerary-delhi-agra.html'>See the 6-day plan &#8594;</a></div>
+<div class='gt'>
+<a class='gt-s' href='/search/label/Delhi'><span>Days 1&#8211;2</span><h3>Delhi</h3><p>Old Delhi food, Red Fort, Humayun&#8217;s Tomb, Qutub Minar</p></a>
+<a class='gt-s' href='/search/label/Agra'><span>Days 3&#8211;4</span><h3>Agra</h3><p>Taj Mahal at sunrise, Agra Fort, Mehtab Bagh sunset</p></a>
+<a class='gt-s' href='/search/label/Jaipur'><span>Days 5&#8211;6</span><h3>Jaipur</h3><p>Amber Fort, Hawa Mahal, City Palace, Nahargarh</p></a>
 </div>
 </section>
 <section class='wrap sec sv' id='hidden'>
@@ -312,7 +321,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <b:if cond='data:view.isHomepage'>
 <section class='statement sv'>
 <h2>Built in Agra.<br/><span class='holo'>Not in a boardroom.</span></h2>
-<p>Every plan and tip comes from people who live a few minutes from the Taj.</p>
+<p>Every guide is written and checked by our team in Agra, a few minutes from the Taj, with prices and timings taken from official sources.</p>
 </section>
 
 <section class='wrap sv' style='padding-top:130px;padding-bottom:130px'>
