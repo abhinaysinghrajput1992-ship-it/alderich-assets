@@ -16,7 +16,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 //]]></script>
 <b:if cond='data:view.isHomepage'>
 <title><data:blog.title.escaped/> | Delhi, Agra and Jaipur travel guides by locals in Agra</title>
-<meta content='Plan Delhi, Agra and Jaipur with Alderich: honest guides, day-by-day plans, Taj Mahal tips, tours and stays, written and checked by our team in Agra.' name='description'/>
+<meta content='Plan Delhi, Agra and Jaipur with Alderich: honest guides, day-by-day plans, Taj Mahal tips and tours, written and checked by our team in Agra.' name='description'/>
 <b:else/>
 <b:if cond='data:view.isError'><title>Page not found | Alderich</title><b:elseif cond='data:view.isLabelSearch'/><title><data:view.search.label.escaped/> travel guides | Alderich</title><b:elseif cond='data:view.isSearch'/><title>Search results | Alderich</title><b:else/><title><data:view.title.escaped/> | <data:blog.title.escaped/></title></b:if>
 <b:if cond='data:view.isSingleItem and data:view.description'><meta expr:content='data:view.description.escaped' name='description'/></b:if>
@@ -177,14 +177,14 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <div class='hero-l'>
 <p class='badge up'><span class='holo' style='font-weight:800'>&#9679; Live</span>Delhi &#183; Agra &#183; Jaipur, planned by locals in Agra</p>
 <h1 class='up' style='animation-delay:.1s'>India,<br/><span class='holo'>decoded.</span></h1>
-<p class='lead up' style='animation-delay:.25s'>Tell us how you like to travel. Get a plan only a local would know, with the tours and stays to match.</p>
+<p class='lead up' style='animation-delay:.25s'>Tell us how you like to travel. Get a plan only a local would know, with the tours and transfers to match.</p>
 <form action='/search' class='ask up' id='ask' method='get' role='search' style='animation-delay:.4s'>
 <span aria-hidden='true' style='font-family:Unbounded,sans-serif;font-size:13px;color:#9D93E8'>&#8984;</span>
 <label class='sr' for='ald-q'>Ask Alderich</label>
 <input id='ald-q' name='q' placeholder='Plan 2 days in Agra on a mid budget&#8230;' type='search'/>
 <button type='submit'>Ask &#8594;</button>
 </form>
-<div class='trust up' style='animation-delay:.55s'><span>&#10003; Written in Agra</span><span>&#10003; Updated December 2026</span><span>&#10003; Licensed guides only</span></div>
+<div class='trust up' style='animation-delay:.55s'><span>&#10003; Written in Agra</span><span>&#10003; Updated December 2026</span><span>&#10003; Checked with official sources</span></div>
 </div>
 <div class='hero-card'>
 <video aria-label='Video of the Taj Mahal at sunrise, seen through the gateway arch' autoplay='autoplay' id='ald-video' loop='loop' muted='muted' playsinline='playsinline' poster='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/hero-poster.jpg' preload='metadata' src='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/hero.mp4'></video>
