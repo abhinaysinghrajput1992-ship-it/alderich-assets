@@ -298,10 +298,11 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <b:if cond='data:post.labels and not data:view.isPage'><p class='eyebrow'><b:loop values='data:post.labels' var='label'><a expr:href='data:label.url' style='margin-right:12px'><data:label.name/></a></b:loop></p></b:if>
 <h1><data:post.title/></h1>
 <b:if cond='not data:view.isPage'>
-<div class='meta'><span>By the Alderich team, Agra</span><span>Updated <time expr:datetime='data:post.date.iso8601'><data:post.date/></time></span></div>
+<div class='meta'><span>By the Alderich team, Agra</span><span>Updated <time expr:datetime='data:post.lastUpdated.iso8601'><data:post.date/></time></span></div>
 <p class='note'>Some links in this guide are partner links. See our <a href='/p/affiliate-disclosure.html'>affiliate disclosure</a>.</p>
 </b:if>
 <div class='post-body'><data:post.body/></div>
+<b:if cond='not data:view.isPage'><script type='application/ld+json'>{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"<data:post.url.canonical.jsonEscaped/>"},"headline":"<data:post.title.jsonEscaped/>","description":"<data:post.snippets.short.jsonEscaped/>",<b:if cond='data:post.featuredImage'>"image":"<data:post.featuredImage.jsonEscaped/>",</b:if>"datePublished":"<data:post.date.iso8601.jsonEscaped/>","dateModified":"<data:post.lastUpdated.iso8601.jsonEscaped/>","author":{"@type":"Organization","name":"Alderich","url":"https://www.alderich.com/p/about.html"},"publisher":{"@type":"Organization","name":"Alderich","logo":{"@type":"ImageObject","url":"https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/favicon-180.png"}}}</script></b:if>
 </article>
 </b:includable>
 </b:widget>
