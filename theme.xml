@@ -134,7 +134,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 .post-body{font-size:18px;line-height:1.8;color:#DCD7CC}
 .post-body h2{font-size:clamp(24px,3vw,34px);line-height:1.2;margin:48px 0 16px;letter-spacing:-.03em}
 .post-body h3{font-size:22px;margin:36px 0 12px;letter-spacing:-.02em}
-.post-body a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.post-body a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}.post-body a[rel~='sponsored']{display:inline-block;margin:10px 0 4px;padding:11px 20px;border-radius:999px;background:var(--gold);color:#060607 !important;font-weight:700;text-decoration:none;line-height:1.3;transition:background .2s}.post-body a[rel~='sponsored']:hover{background:var(--cream)}
 .post-body img{height:auto;border-radius:20px;margin:28px auto}
 .post-body ul,.post-body ol{padding-left:22px}.post-body li{margin:8px 0}
 .post-body blockquote{margin:28px 0;padding:6px 0 6px 22px;border-left:2px solid var(--gold);color:var(--ink);font-size:20px}
