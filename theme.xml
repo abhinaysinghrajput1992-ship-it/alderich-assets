@@ -177,7 +177,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <div class='hero-l'>
 <p class='badge up'><span class='holo' style='font-weight:800'>&#9679; Live</span>Delhi &#183; Agra &#183; Jaipur, planned by locals in Agra</p>
 <h1 class='up' style='animation-delay:.1s'>India,<br/><span class='holo'>decoded.</span></h1>
-<p class='lead up' style='animation-delay:.25s'>Delhi, Agra and Jaipur, planned by locals in Agra. Tell us how you like to travel and get a plan only a local would know, with the tours and stays to match.</p>
+<p class='lead up' style='animation-delay:.25s'>Tell us how you like to travel. Get a plan only a local would know, with the tours and stays to match.</p>
 <form action='/search' class='ask up' id='ask' method='get' role='search' style='animation-delay:.4s'>
 <span aria-hidden='true' style='font-family:Unbounded,sans-serif;font-size:13px;color:#9D93E8'>&#8984;</span>
 <label class='sr' for='ald-q'>Ask Alderich</label>
