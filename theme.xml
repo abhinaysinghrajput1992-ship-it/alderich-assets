@@ -7,6 +7,10 @@
 <meta content='#060607' name='theme-color'/>
 <b:include data='blog' name='all-head-content'/>
 <meta content='A4ABD42269A9AF9D17E874788E9A6025' name='msvalidate.01'/>
+<script async='async' src='https://www.googletagmanager.com/gtag/js?id=G-W4155SRMEP'></script>
+<script>//<![CDATA[
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W4155SRMEP');
+//]]></script>
 <script data-cfasync='false' data-noptimize='1'>//<![CDATA[
 (function(){var s=document.createElement('script');s.async=1;s.setAttribute('data-cmp-ab','2');s.src='https://emrldtp.com/NjE5NzY4.js?t=619768';document.head.appendChild(s);})();
 //]]></script>
