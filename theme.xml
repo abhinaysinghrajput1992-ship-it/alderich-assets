@@ -18,7 +18,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 <title><data:blog.title.escaped/> | Delhi, Agra and Jaipur travel guides by locals in Agra</title>
 <meta content='Plan Delhi, Agra and Jaipur with Alderich: honest guides, day-by-day plans, Taj Mahal tips and tours, written and checked by our team in Agra.' name='description'/>
 <b:else/>
-<b:if cond='data:view.isError'><title>Page not found | Alderich</title><b:elseif cond='data:view.isLabelSearch'/><title><data:view.search.label.escaped/> travel guides | Alderich</title><b:elseif cond='data:view.isSearch'/><title>Search results | Alderich</title><b:else/><title><data:view.title.escaped/> | <data:blog.title.escaped/></title></b:if>
+<b:if cond='data:view.isSearch and !(data:view.isLabelSearch and data:view.search.label in {&quot;Agra&quot;,&quot;Delhi&quot;,&quot;Jaipur&quot;,&quot;Varanasi&quot;,&quot;Golden Triangle&quot;})'><meta content='noindex, follow' name='robots'/></b:if><b:if cond='data:view.isError'><title>Page not found | Alderich</title><b:elseif cond='data:view.isLabelSearch and data:view.search.label in {&quot;Agra&quot;,&quot;Delhi&quot;,&quot;Jaipur&quot;,&quot;Varanasi&quot;,&quot;Golden Triangle&quot;}'/><title><data:view.search.label.escaped/> travel guides | Alderich</title><b:elseif cond='data:view.isLabelSearch'/><title>Guides | Alderich</title><b:elseif cond='data:view.isSearch'/><title>Search results | Alderich</title><b:else/><title><data:view.title.escaped/> | <data:blog.title.escaped/></title></b:if>
 <b:if cond='data:view.isSingleItem and data:view.description'><meta expr:content='data:view.description.escaped' name='description'/></b:if>
 </b:if>
 <link href='https://cdn.jsdelivr.net/gh/abhinaysinghrajput1992-ship-it/alderich-assets@9c3eb34/favicon-32.png' rel='icon' sizes='32x32' type='image/png'/>
@@ -282,7 +282,7 @@ h1,h2,h3,.disp{font-family:'Unbounded','Manrope',sans-serif;margin:0;letter-spac
 <div class='archive'><h1>Page not found</h1><p style='color:#B3AEA4;max-width:560px'>This page has moved or never existed. Try one of our guides, or search for what you need.</p><p style='display:flex;gap:12px;flex-wrap:wrap;margin-top:28px'><a class='btn' expr:href='data:blog.homepageUrl'>Go to homepage</a><a class='btn btn-ghost' href='/search/label/Agra'>Agra guides</a></p></div>
 <b:else/>
 <div class='archive'>
-<h1><b:if cond='data:view.isSearch and data:view.search.query'>Results for &#8220;<data:view.search.query.escaped/>&#8221;<b:elseif cond='data:view.isLabelSearch'/><data:view.search.label.escaped/> guides<b:else/>All guides</b:if></h1>
+<h1><b:if cond='data:view.isSearch and data:view.search.query'>Results for &#8220;<data:view.search.query.escaped/>&#8221;<b:elseif cond='data:view.isLabelSearch and data:view.search.label in {&quot;Agra&quot;,&quot;Delhi&quot;,&quot;Jaipur&quot;,&quot;Varanasi&quot;,&quot;Golden Triangle&quot;}'/><data:view.search.label.escaped/> guides<b:else/>All guides</b:if></h1>
 <div class='grid'><b:loop values='data:posts' var='post'><b:include data='post' name='card'/></b:loop></div>
 <b:if cond='data:posts.size == 0'><p style='color:#8E897F'>No guides found yet. Try another search, or start with the planner on our homepage.</p></b:if>
 <div class='pager'>
