@@ -1,0 +1,44 @@
+{
+ "trains": {
+  "title": "Book Train Tickets in India",
+  "label": "Trains",
+  "emoji": "🚆",
+  "slug": "book-train-tickets-in-india"
+ },
+ "flights": {
+  "title": "Book Flights to Delhi, Jaipur and Varanasi",
+  "label": "Flights",
+  "emoji": "✈️",
+  "slug": "book-flights-to-delhi-jaipur-and"
+ },
+ "buses": {
+  "title": "Book Bus Tickets in India",
+  "label": "Buses",
+  "emoji": "🚌",
+  "slug": "book-bus-tickets-in-india"
+ },
+ "hotels": {
+  "title": "Book Hotels in Delhi, Agra, Jaipur and Varanasi",
+  "label": "Hotels",
+  "emoji": "🏨",
+  "slug": "book-hotels-in-delhi-agra-jaipur-and"
+ },
+ "tours": {
+  "title": "Book Tours and Monument Tickets",
+  "label": "Tours & tickets",
+  "emoji": "🎟️",
+  "slug": "book-tours-and-monument-tickets"
+ },
+ "transfers": {
+  "title": "Book Airport Transfers",
+  "label": "Airport transfers",
+  "emoji": "🚕",
+  "slug": "book-airport-transfers"
+ },
+ "esim": {
+  "title": "eSIM and Mobile Data for India",
+  "label": "eSIM & data",
+  "emoji": "📶",
+  "slug": "esim-and-mobile-data-for-india"
+ }
+}
